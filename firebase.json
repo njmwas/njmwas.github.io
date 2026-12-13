@@ -1,7 +1,7 @@
 {
   "hosting": {
     "target":"njmwas",
-    "public": "public",
+    "public": ".",
     "ignore": [
       "firebase.json",
       "**/.*",
