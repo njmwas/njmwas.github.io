@@ -1,0 +1,26 @@
+/* Custom subtle scrollbars & background patterns */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #090D16;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1E293B;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #3B82F6;
+}
+
+.bg-grid-pattern {
+    background-image: radial-gradient(rgba(59, 130, 246, 0.14) 1px, transparent 1px);
+    background-size: 28px 28px;
+}
+
+.dark .bg-grid-pattern {
+    background-image: radial-gradient(rgba(59, 130, 246, 0.1) 1px, transparent 1px);
+}
